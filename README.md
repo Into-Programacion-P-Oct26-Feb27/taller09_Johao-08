@@ -1,4 +1,7 @@
 # Taller 9 (Laboratorio)
+# Integrantes
+Edison Puglla
+Hector Fernandez
 ## Construcción de programas usando arreglos unidimensionales
 
 Revisar los ejercicios propuestos en el proyecto de Netbeans denominado: **EjerciciosT9**
