@@ -16,8 +16,28 @@ public class Ejercicio03 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
         
-    }
+        int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
+        int suma = 0;
+        double media = 0;
+        int[] elementos = new int[2];
 
-}
+        for (int i = 0; i < arreglo.length; i = i + 1) {
+            suma = suma + arreglo[i];
+        }
+
+        media = (double) suma / arreglo.length;
+
+        for (int i = 0; i < arreglo.length; i = i + 1) {
+            if (media > arreglo[i]) {
+                elementos[1] = elementos[1] + 1;
+            } else if (media < arreglo[i]) {
+                elementos[0] = elementos[0] + 1;
+            }
+        }
+
+        System.out.printf("Los elementos arriba de la media aritmética son: %d%n"
+                + "Los elementos por debajo de la media aritmética son: %d%n",
+                elementos[0], elementos[1]);
+
+}}
