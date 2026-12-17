@@ -16,6 +16,10 @@ public class Ejercicio03 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+<<<<<<< HEAD
+=======
+        int[] arreglo1 = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
+>>>>>>> 44878344c7bb58f728358f162d6cdb237d61ab02
         
         int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
         int suma = 0;

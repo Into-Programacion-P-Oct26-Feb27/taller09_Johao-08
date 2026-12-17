@@ -19,7 +19,7 @@ public class Ejercicio02 {
         int[] respuestas = {1, 10, 11, 12, 12, 13, 16, 17, 18, 8, 9, 10, 21, 
             -1, 100, 200, 2, 21, 22, 27};
         String[] rangos = {"1-5", "6-10", "11-15", "16-20"};
-        int[] valoresRangos = new int[4]; // {0, 0, 0, 0, 0}
+        int[] valoresRangos = new int[5]; // {0, 0, 0, 0, 0}
         int respuesta;
 
         for (int i = 0; i < respuestas.length; i++) {
@@ -35,7 +35,8 @@ public class Ejercicio02 {
                     } else {
                         if ((respuesta >= 16) && (respuesta <= 20)) {
                             valoresRangos[3] = valoresRangos[3] + 1;
-                        }
+                        }else
+                            valoresRangos[4] = valoresRangos[4] + 1;
 
                     }
                 }
@@ -47,6 +48,7 @@ public class Ejercicio02 {
             System.out.printf("Rango %s - valor %d\n", rangos[i],
                     valoresRangos[i]);
         }
+        System.out.printf("Fuera de rango - valor %d ",valoresRangos[4]);
 
     }
 
